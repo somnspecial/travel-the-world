@@ -1,0 +1,16 @@
+node_modules/
+.env
+/data/screenshots/
+.vscode/
+dist/
+build/
+.DS_Store
+npm-debug.log*
+yarn-error.log*
+/.idea/
+coverage/.env
+node_modules/
+data/screenshots/*
+!data/screenshots/.gitkeep
+dist/
+*.log
